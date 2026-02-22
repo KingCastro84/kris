@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Group5C Project Page </title>
+    <link rel="stylesheet" href="main.css">
+
+</head>
+<body>
+
+<header>
+    <h1>Group5C Portfolio </h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="projects.html">Projects</a></li>
+             <li><a href="blog.html">Blog</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h2>Our Projects</h2>
+
+    <section>
+        <h3>Group5C Members</h3>
+        <ul>
+            <li>ARON KRISTIAN</li>
+            <li>MAXWELL WAKULINDA</li>
+            <li>BRIAN CHERUIYOT SAWE</li>
+            <li>HORDS BRANDON ALOOO</li>
+            <li>KYALO MULU</li>
+        </ul>
+    </section>
+
+    <article>
+        <h3>Student Management System</h3>
+        <p>A web-based system that manages student records, grades, and attendance.</p>
+        <ul>
+            <li>list of technologies used
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul 
+             </li>  
+        </ul>
+    </article>
+
+    <article>
+        <h3>Personal Budget Tracker</h3>
+        <p>An application that helps users track income and expenses.</p>
+        <ul>
+            <li>List of technologies used
+                <ul>
+                    <li>HTML Forms</li>
+                    <li>JavaScript Validation</li>
+                </ul>
+             </li>
+        </ul>
+    </article>
+
+    <article>
+        <h3>Online Quiz Platform</h3>
+        <p>A simple quiz website that evaluates answers and displays scores.</p>
+        <ul>
+            <li>List of Technologies used
+                <ul>
+                    <li>Semantic HTML</li>
+                    <li>Basic DOM Manipulation</li>
+
+                </ul>
+             </li>
+        </ul>
+    </article>
+
+    <section>
+        <h3>Contact Us</h3>
+
+        <form action="#" method="post">
+            <label>Name:</label><br>
+            <input type="text" name="name" required><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" name="email" required><br><br>
+
+            <label>Message:</label><br>
+            <textarea name="message" rows="5" cols="30" required></textarea><br><br>
+
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Group5C Portfolio. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

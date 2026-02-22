@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Group5C Homepage</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<header>
+    <h1>Group5C Portfolio</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="projects.html">Projects</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Innovating Through Technology</h2>
+        <p>
+            We are passionate IT students from Multimedia University building
+            digital solutions that solve real-world problems.
+        </p>
+        <a href="projects.html" class="btn">View Our Projects</a>
+    </section>
+
+    <!-- About Preview -->
+    <section class="about-preview">
+        <img src="images/happy-multi-ethnic-young-group-260nw-2461211287.webp" alt="Group Photo">
+        <div>
+            <h3>Who We Are</h3>
+            <p>
+                Group5C is a team of second-year IT students committed to
+                learning, innovation, and building impactful tech solutions.
+            </p>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section>
+        <h3 class="team-title">Meet Our Team</h3>
+        <div class="team-container">
+
+            <div class="team-card">
+                <h4>ARON KRISTIAN</h4>
+                <p>CIT-221-031/2024</p>
+                <button>View Profile</button>
+            </div>
+
+            <div class="team-card">
+                <h4>MAXWELL WAKULINDA</h4>
+                <p>CIT-221-093/2024</p>
+                <button>View Profile</button>
+            </div>
+
+            <div class="team-card">
+                <h4>BRIAN CHERUIYOT SAWE</h4>
+                <p>CIT-221-084/2024</p>
+                <button>View Profile</button>
+            </div>
+
+            <div class="team-card">
+                <h4>HORDS BRANDON ALOOO</h4>
+                <p>CIT-221-079/2024</p>
+                <button>View Profile</button>
+            </div>
+
+            <div class="team-card">
+                <h4>KYALO MULU</h4>
+                <p>CIT-221-019/2024</p>
+                <button>View Profile</button>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Group5C Portfolio. All rights reserved.</p>
+    <p>Email: Group5C@gmail.com</p>
+</footer>
+
+</body>
+</html>
